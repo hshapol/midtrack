@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-02",
-  "date": "2026-12-02",
-  "fetchedAt": "2026-12-02T06:24:29.825Z",
+  "lastUpdated": "2026-12-03",
+  "date": "2026-12-03",
+  "fetchedAt": "2026-12-03T10:54:27.011Z",
   "markets": {
     "polymarket": {
       "houseD": 100,
@@ -16,17 +16,17 @@
       "dSweepPct": 0,
       "splitPct": 0,
       "repSweepPct": 0,
-      "updatedDate": "2026-12-02"
+      "updatedDate": "2026-12-03"
     }
   },
   "genericBallot": {
     "avg": {
       "source": "SB-style Avg",
       "dem": 48.9,
-      "rep": 41.3,
-      "margin": "7.6",
+      "rep": 41.2,
+      "margin": "7.7",
       "date": "11/02",
-      "dateRange": "06/03 - 11/02"
+      "dateRange": "06/04 - 11/02"
     },
     "polls": [
       {
