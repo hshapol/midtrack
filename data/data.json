@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-03",
-  "date": "2026-12-03",
-  "fetchedAt": "2026-12-03T10:54:27.011Z",
+  "lastUpdated": "2026-12-04",
+  "date": "2026-12-04",
+  "fetchedAt": "2026-12-04T17:36:16.653Z",
   "markets": {
     "polymarket": {
       "houseD": 100,
@@ -16,7 +16,7 @@
       "dSweepPct": 0,
       "splitPct": 0,
       "repSweepPct": 0,
-      "updatedDate": "2026-12-03"
+      "updatedDate": "2026-12-04"
     }
   },
   "genericBallot": {
@@ -26,7 +26,7 @@
       "rep": 41.2,
       "margin": "7.7",
       "date": "11/02",
-      "dateRange": "06/04 - 11/02"
+      "dateRange": "06/05 - 11/02"
     },
     "polls": [
       {
@@ -915,9 +915,9 @@
     }
   },
   "trumpApproval": {
-    "approve": 33.4,
-    "disapprove": 64.2,
-    "net": -30.8
+    "approve": 36.2,
+    "disapprove": 61,
+    "net": -24.8
   },
   "nateApproval": []
 }
