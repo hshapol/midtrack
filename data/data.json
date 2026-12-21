@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-20",
-  "date": "2026-12-20",
-  "fetchedAt": "2026-12-20T14:59:20.713Z",
+  "lastUpdated": "2026-12-21",
+  "date": "2026-12-21",
+  "fetchedAt": "2026-12-21T18:29:00.586Z",
   "markets": {
     "polymarket": {
       "houseD": 100,
@@ -16,7 +16,7 @@
       "dSweepPct": 0,
       "splitPct": 0,
       "repSweepPct": 0,
-      "updatedDate": "2026-12-20"
+      "updatedDate": "2026-12-21"
     }
   },
   "genericBallot": {
