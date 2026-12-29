@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-28",
-  "date": "2026-12-28",
-  "fetchedAt": "2026-12-28T19:38:49.803Z",
+  "lastUpdated": "2026-12-29",
+  "date": "2026-12-29",
+  "fetchedAt": "2026-12-29T16:53:53.450Z",
   "markets": {
     "polymarket": {
       "houseD": 100,
@@ -13,10 +13,10 @@
     "kalshi": {
       "houseD": null,
       "senateR": null,
-      "dSweepPct": 75,
+      "dSweepPct": 76,
       "splitPct": 1,
       "repSweepPct": 4,
-      "updatedDate": "2026-12-28"
+      "updatedDate": "2026-12-29"
     }
   },
   "genericBallot": {
