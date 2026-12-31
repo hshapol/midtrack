@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-30",
-  "date": "2026-12-30",
-  "fetchedAt": "2026-12-30T18:40:11.125Z",
+  "lastUpdated": "2026-12-31",
+  "date": "2026-12-31",
+  "fetchedAt": "2026-12-31T16:55:14.091Z",
   "markets": {
     "polymarket": {
       "houseD": 100,
@@ -15,8 +15,8 @@
       "senateR": null,
       "dSweepPct": 76,
       "splitPct": 1,
-      "repSweepPct": 4,
-      "updatedDate": "2026-12-30"
+      "repSweepPct": 2,
+      "updatedDate": "2026-12-31"
     }
   },
   "genericBallot": {
